@@ -19,14 +19,14 @@ for color in colors: # cleaner loop
 for color in reversed(colors): # cleaner reversed loop
     print color
 for i, color in enumerate(colors): # cleaner loop over collection+indices
-    print i, '-->', colors[i]
+    print i, '-->', colors
 for name, color in zip(names, colors): # loop two collections
     print name, '-->', color
 for name, color in izip(names, colors): # loop two collections
     print name, '-->', color
-for color in sorted(color): # ,reverse=True
+for color in sorted(colors): # ,reverse=True
     print color
-for k in d.keys(): # loop over dict keys
+for k in list(d): # loop over dict keys
     if k.startswith('r):
         del[k]
 for k, v in d.iteritems(): # loop over dict keys + values       
